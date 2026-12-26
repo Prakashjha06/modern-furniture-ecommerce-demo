@@ -20,8 +20,8 @@ export const SHOP_CONFIG = {
   locale: 'en-IN',
 
   // Contact & Zero-Cost Order Channels (WhatsApp + Mailto)
-  whatsappNumber: '919845012345', // International format without '+' for wa.me
-  displayPhone: '+91 98450 12345',
+  whatsappNumber: '910000000000', // Shop's own number, international format without '+' for wa.me
+  displayPhone: '+91 00000 00000',
   email: 'studio@viharaliving.example.com',
 
   // Theme Palette (60% Alabaster Canvas · 30% Warm Stone Surface · 10% Forest Espresso Accent)

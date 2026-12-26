@@ -123,7 +123,7 @@ export const CustomQuoteView: React.FC = () => {
                   type="tel"
                   value={form.phone}
                   onChange={(e) => setForm((prev) => ({ ...prev, phone: e.target.value }))}
-                  placeholder="+91 98450 12345"
+                  placeholder="+91 XXXXX XXXXX"
                   className="w-full px-3.5 py-2.5 text-sm bg-[#FAF9F6] border border-[#E5E0D8] rounded-lg"
                 />
                 {errors.phone && (

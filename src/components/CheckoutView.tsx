@@ -301,7 +301,7 @@ export const CheckoutView: React.FC<CheckoutViewProps> = ({
                 onChange={(e) =>
                   setFormValues((prev) => ({ ...prev, phone: e.target.value }))
                 }
-                placeholder="e.g. +91 98450 12345"
+                placeholder="e.g. +91 XXXXX XXXXX"
                 className="w-full px-3.5 py-2.5 text-sm bg-[#FAF9F6] border border-[#E5E0D8] rounded-lg text-[#1C1B19] focus:outline-none focus:border-[#2C3E35]"
               />
               {errors.phone && (

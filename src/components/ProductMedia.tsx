@@ -198,7 +198,7 @@ export const ProductMedia: React.FC<ProductMediaProps> = ({
           <span aria-hidden="true">·</span>
           <span>Kiln-Dried Timber</span>
           <span aria-hidden="true">·</span>
-          <span>10-Year Structural Warranty</span>
+          <span>10-Year Structural Warranty (sample)</span>
         </div>
       </div>
     );

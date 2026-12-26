@@ -299,7 +299,7 @@ export const AdminApp: React.FC = () => {
             <span className="text-[#E5E0D8]" aria-hidden="true">
               |
             </span>
-            <span className="font-display text-lg font-semibold text-[#1C1B19] whitespace-nowrap">
+            <span className="font-display text-sm sm:text-lg font-semibold text-[#1C1B19]">
               {SHOP_CONFIG.shopName} · Owner Admin
             </span>
           </div>

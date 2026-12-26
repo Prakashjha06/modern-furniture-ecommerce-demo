@@ -75,7 +75,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             <div className="mt-8 pt-6 border-t border-[#E5E0D8] flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-[#66615B]">
-              <span>10-Year Structural Warranty</span>
+              <span>10-Year Structural Warranty (sample)</span>
               <span aria-hidden="true">·</span>
               <span>Free Delivery Above ₹25,000</span>
               <span aria-hidden="true">·</span>
@@ -209,7 +209,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   10 Years
                 </p>
                 <p className="mt-1 text-xs text-[#66615B]">
-                  Structural joinery & termite warranty
+                  Structural joinery & termite warranty (sample)
                 </p>
               </div>
             </div>
@@ -217,6 +217,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
           {/* 3 Attributable Testimonials */}
           <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <p className="md:col-span-3 text-xs text-[#66615B]">Sample reviews for demonstration only.</p>
             {SHOP_CONFIG.testimonials.map((item) => (
               <blockquote
                 key={item.id}
