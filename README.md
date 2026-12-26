@@ -10,7 +10,7 @@ Designed as a frontend demonstration, Vihara Living illustrates how furniture bu
 
 ### 🌐 Live Demo
 
-**[🚀 Explore the Live Website](https://regal-baklava-8413e4.netlify.app)**
+**[🚀 Explore the Live Website](https://animated-biscotti-ceb48d.netlify.app)**
 
 **[💻 View Source Code](https://github.com/Prakashjha06/modern-furniture-ecommerce-demo)**
 
@@ -243,7 +243,7 @@ The project is deployed using **Netlify**.
 
 ### Live Website
 
-**https://regal-baklava-8413e4.netlify.app**
+**https://animated-biscotti-ceb48d.netlify.app**
 
 ### Build Configuration
 
